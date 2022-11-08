@@ -1,11 +1,5 @@
 import os
 
-
-# Alyssa Hammonds
-# 1001744310
-# 11/7/2022
-# Windows
-
 # Create Stack to be able to use push and pop
 class Stack:
     def __init__(self):
